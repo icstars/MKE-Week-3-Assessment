@@ -13,4 +13,4 @@ Fork this remote repositiory to your local repository
 Correct your name in your fork
 Commit with a meaningful message in your fork
 Push to GitHub and merge to the main branch in your fork
-Aim for at least two commits following scaffold → feature
+Aim for at least two commits following scaffold → feature.
